@@ -1,0 +1,13 @@
+name: poki-kazani-dev
+
+services:
+  poki:
+    build:
+      dockerfile: ./Dockerfile
+    environment:
+      - POKI_API_KEY=BXJvrJHNrLgZRwnUGBBn/QuVGolFdJLiYa0QqS4Tkzg=
+    ports:
+      - "17359:8000"
+    restart: unless-stopped
+    volumes:
+      - "./data:/data"
